@@ -1,0 +1,19 @@
+Axis Bank
+STATEMENT OF ACCOUNT
+Account Holder: Vikram Nair
+Account Number: 927928329761   IFSC: UTIB0255084
+Statement Period: 16/03/2022 to 10/11/2022
+Opening Balance: 250,251
+Txn Date | Narration | Chq/Ref No | Withdrawal | Deposit | Balance
+05/07/2020 | IMPS/865056 | 585434 | 19,684 | 64,956 | 709,812
+14/08/2022 | UPI/83954463 | 371253 | 10,005 | - | 422,975
+Scanned copy - original to be verified at the time of disbursal.
+11/02/2025 | IMPS/601877 | 508664 | 27,936 | - | 132,171
+03/09/2024 | ATM WDL | 656412 | - | 67,377 | 793,181
+Please do not share your OTP, PIN or password with anyone.
+11/12/2019 | NEFT-Bluewave L | 791146 | 3,471 | - | 695,975
+20/02/2024 | POS Nagpur | 300458 | - | - | 434,483
+15/11/2021 | UPI/78321685 | 577293 | 37,020 | 36,346 | 445,565
+16/06/2018 | POS Nagpur | 087594 | 21,249 | - | 392,714
+Issued subject to the provisions of applicable law and regulations.
+Closing Balance: 307,807
